@@ -1,5 +1,5 @@
 ---
-title: "Claude とのチャット、頭が💣💥するからホワイトボードで話せるようにした！"
+title: "チャットで脳がパンクしたので、Claudeと無限キャンバスで話せるようにした 🧠✨"
 emoji: "🗯️"
 type: "idea"
 topics: ["claude", "claudecode", "ai", "oss"]
