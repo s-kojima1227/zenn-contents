@@ -33,8 +33,8 @@ https://github.com/s-kojima1227/board-talk
 
 Claude Code のスキルです。Claude との相談を、チャットではなく、Claude のホワイトボード（Whiteboard 型の Artifact）の上でやります。
 
-![board-talk を使っている画面のイメージ](/images/board-talk/hero.png)
-*説明用のイメージです。実際の画面とは細部が異なります。*
+![カフェの事前注文を題材に、コメントした場所から回答が枝分かれする様子](/images/board-talk/demo-ja.gif)
+*Claude Web 版に board-talk の SKILL.md を渡して実演。操作中の画面をつなぎ、生成待ちを省いています。*
 
 使い方はこれだけ。
 
@@ -63,12 +63,6 @@ Claude Code のスキルです。Claude との相談を、チャットではな�
 「どっちがいい？」には比較表、「どう流れる？」には流れ図、「どんな画面？」にはスケッチ。ちなみに、ドキュメントやスライドのような別の Artifact も、ボードの中にそのまま埋め込めます。
 
 ![比較表、流れ図、画面のスケッチ、埋め込まれたドキュメント](/images/board-talk/benefit-shapes.png)
-
-### 自分のペースで進められる
-
-最初に置かれるのは、話の出発点 1 つだけ。コメントするたびに、少しずつ広がります。
-
-![出発点 1 つから、少しずつ枝が広がる](/images/board-talk/benefit-pace.png)
 
 ## 📦 入れ方
 
