@@ -1,9 +1,9 @@
 ---
 title: "チャットで脳がパンクするので、Claudeとホワイトボードで話せるようにした 🧠✨"
-emoji: "🗯️"
+emoji: "🫠"
 type: "idea"
 topics: ["claude", "claudecode", "ai", "oss"]
-published: false
+published: true
 publication_name: "handy_inc"
 ---
 
