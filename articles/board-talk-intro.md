@@ -4,6 +4,7 @@ emoji: "🗯️"
 type: "idea"
 topics: ["claude", "claudecode", "ai", "oss"]
 published: false
+publication_name: "handy_inc"
 ---
 
 ## 😵 Claude とのチャット、マジ疲れる！
@@ -99,3 +100,9 @@ claude plugin install board-talk@board-talk
 MIT ライセンスで公開しています。チャットに疲れている人は、ぜひ試してみてください。気になった所があれば Issue で教えてもらえるとうれしいです。
 
 https://github.com/s-kojima1227/board-talk
+
+## 🙌 We are hiring!
+
+ハンディでは、一緒にプロダクトを作っていく仲間を募集しています。こんなふうに AI との働き方を工夫するのが好きな方は、ぜひ覗いてみてください！
+
+https://recruit.handy.school/job/product
