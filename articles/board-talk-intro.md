@@ -95,6 +95,10 @@ MIT ライセンスで公開しています。チャットに疲れている人�
 
 https://github.com/s-kojima1227/board-talk
 
+あまりに便利なので、「これを標準の機能にしてほしい！」という要望も Anthropic に出してみました。同じ気持ちの人は、👍 を付けてもらえるとうれしいです。
+
+https://github.com/anthropics/claude-code/issues/120141
+
 ## 🙌 We are hiring!
 
 ハンディでは、一緒にプロダクトを作っていく仲間を募集しています。こんなふうに AI との働き方を工夫するのが好きな方は、ぜひ覗いてみてください！
